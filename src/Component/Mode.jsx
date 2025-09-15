@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { BiSolidSun, BiSolidMoon } from "react-icons/bi";
+import { BiSolidMoon, BiSolidSun } from "react-icons/bi";
+
 
 function Darkmode() {
   const [theme, setTheme] = useState(

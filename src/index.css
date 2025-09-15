@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+html{
+  direction: rtl;
+}
+@theme {
+  --color-primary: #9E452F;
+  --color-secondary: #BF533B;
+  --color-background: #554B4D;
+}
+:root {
+  color-scheme: light dark;
+}
